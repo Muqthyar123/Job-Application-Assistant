@@ -1,0 +1,5 @@
+{
+  "name": "Job Application Assistant Model ",
+  "description": "A full-stack style career assistant running entirely in the browser. It analyzes your resume against job descriptions, provides improvement tips, and offers a chat interface for deep-dive career advice using Google Gemini.",
+  "requestFramePermissions": []
+}
